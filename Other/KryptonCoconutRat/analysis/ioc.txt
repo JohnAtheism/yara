@@ -1,0 +1,60 @@
+# IOCs - Krypton 1.21.11.jar (static analysis only)
+
+## Network
+discord.com/api/webhooks/1567993661617213510/BoHZun4w5cs9JuJkAvnjwCOQ5JVXTZR9UDJuynySbc8YLZeLlWIXKtTsdf7bBN2-yBVP
+https://discord.com/api/v9/users/@me
+https://api.ipify.org
+http://ip-api.com/json/
+discord.gg/hB6EWcC9an
+
+## Files / paths
+%TEMP%\dk\<sha256>\e.dll
+%TEMP%\dk\<sha256>\f.dll
+%APPDATA%\discord\Local State
+%APPDATA%\discordcanary\Local State
+%APPDATA%\discordptb\Local State
+%APPDATA%\Lightcord\Local State
+%APPDATA%\discorddevelopment\Local State
+%APPDATA%\Vencord\Local State
+%APPDATA%\<app>\Local Storage\leveldb\*.ldb
+%APPDATA%\<app>\Local Storage\leveldb\*.log
+c_*.zip  (temp, contains report.txt)
+Coconut_Rat_<session>.zip
+
+## Process / command line
+powershell -NoProfile -Command Add-Type -AssemblyName System.Security;...ProtectedData]::Unprotect...
+Thread names: c, client-status, client-theme, client-worker
+
+## Strings
+Coconut Rat
+New Hit — @everyone
+Krypton - Cracked by Xennt Squad
+This Is Successfully Reverse Engineered by Toasty and Xennt Squad
+Toasty Is Here
+382c032e-1746-4eee-8182-1a75967d31c2
+597cbf87e2a2841921dde26d98f53aa0
+FC975091AAABFF9C43BCFAD83182E408B788E088A51EDAAFD3ED71AB5C05AE64
+
+## Hashes (SHA-256)
+aa9e3affa8939a00db086665ee3784ed0837f743d83f2f59e85ab4b5ce618593  Krypton 1.21.11.jar
+dbcedc5149363af584924860b5fc0915fa25cea8d6570e9308ea37e87d4e5214  p379036/a.class (stealer)
+8f556a579a9cfa752766303c52a4f294474e4136433ad225f2587087b5af638b  com/example/ExampleMod.class (decoy)
+a46d7a83392e44a939e28f1def3c7cb537ddc0632c984cc0bb713196a91327e2  dev/krypton/Il.class (real entrypoint)
+f6fb58206b3b269ea7c9193a3af257a67a006a92d95bf065ff08f96cccf8da21  a/b804821ee8d998c32/a.class (native loader)
+a45da9434e486c7987b652282a33124e9a97c7905099f42f095a41dee4526ee6  dev/krypton/Io/e.dll
+81b213a445347483d01865017bffdd54499cda4d3229621a6177918d089c7b7a  dev/krypton/Io/f.dll
+753b06beea00708610494f590726ae2d37f5ef4e917af7ea1a666dc60cc403a1  dev/krypton/Io/a (module config)
+f7b56ff146cb75f61370f20152aeb2d94b1f279296207cba1e8e3f4c28d863e0  dev/krypton/Io/b (IDs)
+32e989f2cf4de02c65ea6ce3aa5d338988cd3db7aca5934cdc058501bc3b1d68  dev/krypton/Io/c
+6825d11411e44ecdc776bbad0c41c0f2168b0ed6bc668c1b42ea6631c647f686  dev/krypton/Io/d
+
+## XOR key (obfuscated strings)
+5A 21 21 9F 13 4C 8E 02
+
+## Native protector markers (jvmtp 1.8)
+PE sections: .jvmtpbt, .jvmtpmf
+Magic: 1KAPTMVJ (0x4A564D5450414B31)
+Exports: jvmtp_seed, JNI_OnLoad, Java_a_b804821ee8d998c32_a_init, Java_dev_krypton_Ig_bindModuleMetadata
+Anti-debug fail-fast exit code 0xDEAD (TerminateProcess)
+Anti-VM strings: VBoxVBoxVBox, VMwareVMware, wine_get_version
+Forged PE timestamp (e.dll): 2066-06-28

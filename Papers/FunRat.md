@@ -11,6 +11,8 @@ The chain is designed to keep working when individual hosts or relay domains
 are blocked. Stage locations come from TON, a Cloudflare Worker relay, and
 panel configuration rather than from one fixed URL.
 
+Static-analysis artifacts for this report are under [Other/FunRat](../Other/FunRat/).
+
 ## Stage summary
 
 | Stage | Role | Main effect |

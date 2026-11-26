@@ -1,0 +1,470 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package dev.krypton;
+
+import dev.krypton.1Q;
+import dev.krypton.2Q;
+import dev.krypton.7J;
+import dev.krypton.Constants;
+import java.lang.invoke.CallSite;
+import java.lang.invoke.MethodHandle;
+import java.lang.invoke.MethodHandles;
+import java.lang.invoke.MethodType;
+import java.lang.invoke.MutableCallSite;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.util.List;
+import java.util.function.Function;
+import java.util.function.Supplier;
+import net.minecraft.class_1799;
+import net.minecraft.class_2378;
+
+/*
+ * Illegal identifiers - consider using --renameillegalidents true
+ * Uses jvm11+ dynamic constants - pseudocode provided - see https://www.benf.org/other/cfr/dynamic-constants.html
+ */
+public class 9Q
+implements 7J {
+    private final class_2378 4;
+    private final Supplier 3;
+    private final Function 0;
+    private final Function 2;
+    private List 5;
+    private static final Object[] a = new Object[19];
+    private static final String[] b = new String[19];
+    private static transient /* synthetic */ String PMpUqhGVnE = "LW+1JyYu6mHVMTAY5UwneZMFiBc3gyeJo7/AqXBycJU=";
+
+    9Q(class_2378 class_23782, Supplier supplier, Function function, Function function2) {
+        this.4 = class_23782;
+        this.3 = supplier;
+        this.0 = function;
+        this.2 = function2;
+    }
+
+    @Override
+    public List 6(Object[] objectArray) {
+        9Q q;
+        long l;
+        block4: {
+            block5: {
+                l = (Long)objectArray[0];
+                int n = 1Q.5();
+                try {
+                    try {
+                        q = this;
+                        if (n == 0) break block4;
+                        if (9Q.a("\u00a2", (Object)q, (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47512)), (long)l) != null) break block5;
+                    }
+                    catch (2Q q2) {
+                        throw 9Q.a(q2);
+                    }
+                    9Q.a("c", (Object)this, (List)((List)((Object)9Q.a("\u00e4", (Object)9Q.a("\u00a2", (Object)this, (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47513)), (long)l), (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47514)), (long)l))), (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47515)), (long)l);
+                }
+                catch (2Q q3) {
+                    throw 9Q.a(q3);
+                }
+            }
+            q = this;
+        }
+        return 9Q.a("\u00a2", (Object)q, (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47516)), (long)l);
+    }
+
+    @Override
+    public String 9(Object[] objectArray) {
+        long l = (Long)objectArray[1];
+        return (String)((Object)9Q.a("\u00e4", (Object)9Q.a("\u00a2", (Object)this, (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47517)), (long)l), (Object)objectArray[0], (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47518)), (long)l));
+    }
+
+    @Override
+    public class_1799 8(Object[] objectArray) {
+        long l = (Long)objectArray[0];
+        return (class_1799)9Q.a("\u00e4", (Object)9Q.a("\u00a2", (Object)this, (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47519)), (long)l), (Object)objectArray[1], (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47520)), (long)l);
+    }
+
+    @Override
+    public String 0(long l, Object object) {
+        return 9Q.a("\u00e4", (Object)9Q.a("\u00e4", (Object)9Q.a("\u00a2", (Object)this, (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47521)), (long)l), (Object)object, (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47522)), (long)l), (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47523)), (long)l);
+    }
+
+    @Override
+    public Object 2(Object[] objectArray) {
+        long l = (Long)objectArray[0];
+        return 9Q.a("\u00e4", (Object)9Q.a("\u00a2", (Object)this, (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47524)), (long)l), (Object)9Q.a("\u00f4", (String)objectArray[1], (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47525)), (long)l), (long)( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47526)), (long)l);
+    }
+
+    private static 2Q a(2Q q) {
+        return q;
+    }
+
+    static {
+        9Q.a();
+    }
+
+    private static int a(long l, long l2) {
+        int n;
+        int n2;
+        int n3 = (int)((l ^= l2 << 48 | l2) >>> 46);
+        if (b[n3] != null) {
+            return n3;
+        }
+        Object object = a[n3];
+        if (!(object instanceof String)) {
+            return n3;
+        }
+        int n4 = 0;
+        n4 = switch ((int)(l >>> 42 & 0x3FL)) {
+            case 0 -> 55;
+            case 1 -> 4;
+            case 2 -> 29;
+            case 3 -> 25;
+            case 4 -> 16;
+            case 5 -> 58;
+            case 6 -> 38;
+            case 7 -> 40;
+            case 8 -> 52;
+            case 9 -> 47;
+            case 10 -> 33;
+            case 11 -> 23;
+            case 12 -> 50;
+            case 13 -> 28;
+            case 14 -> 10;
+            case 15 -> 62;
+            case 16 -> 51;
+            case 17 -> 54;
+            case 18 -> 41;
+            case 19 -> 45;
+            case 20 -> 53;
+            case 21 -> 24;
+            case 22 -> 18;
+            case 23 -> 59;
+            case 24 -> 13;
+            case 25 -> 36;
+            case 26 -> 43;
+            case 27 -> 8;
+            case 28 -> 6;
+            case 29 -> 42;
+            case 30 -> 60;
+            case 31 -> 34;
+            case 32 -> 35;
+            case 33 -> 12;
+            case 34 -> 63;
+            case 35 -> 44;
+            case 36 -> 37;
+            case 37 -> 7;
+            case 38 -> 39;
+            case 39 -> 27;
+            case 40 -> 22;
+            case 41 -> 49;
+            case 42 -> 20;
+            case 43 -> 1;
+            case 44 -> 17;
+            case 45 -> 26;
+            case 46 -> 56;
+            case 47 -> 57;
+            case 48 -> 48;
+            case 49 -> 3;
+            case 50 -> 15;
+            case 51 -> 31;
+            case 52 -> 14;
+            case 53 -> 30;
+            case 54 -> 61;
+            case 55 -> 21;
+            case 56 -> 5;
+            case 57 -> 9;
+            case 58 -> 0;
+            case 59 -> 32;
+            case 60 -> 19;
+            case 61 -> 2;
+            case 62 -> 46;
+            default -> 11;
+        };
+        int[] nArray = new int[6];
+        int n5 = 0;
+        while (n5 < 6) {
+            n2 = 7 * (5 - n5);
+            n = (int)(l >>> n2 & 0x7FL);
+            if ((n -= n4) < 0) {
+                n += 128;
+            }
+            nArray[n5] = n;
+            ++n5;
+        }
+        char[] cArray = ((String)object).toCharArray();
+        n2 = 0;
+        while (n2 < cArray.length) {
+            n = nArray[n2 % nArray.length];
+            if (n == 0) break;
+            cArray[n2] = (char)(cArray[n2] ^ n);
+            ++n2;
+        }
+        9Q.b[n3] = new String(cArray);
+        return n3;
+    }
+
+    private static void a() {
+        Object[] objectArray = a;
+        a[0] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29304);
+        objectArray[1] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29305);
+        objectArray[2] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29306);
+        objectArray[3] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29307);
+        objectArray[4] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29308);
+        objectArray[5] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29309);
+        objectArray[6] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29310);
+        objectArray[7] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29311);
+        objectArray[8] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29312);
+        objectArray[9] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29313);
+        objectArray[10] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29314);
+        objectArray[11] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29315);
+        objectArray[12] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29316);
+        objectArray[13] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29317);
+        objectArray[14] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29318);
+        objectArray[15] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29319);
+        objectArray[16] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29320);
+        objectArray[17] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29321);
+        Object[] objectArray2 = objectArray;
+        objectArray[18] =  /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29322);
+    }
+
+    private static Class b(long l, long l2) {
+        Object object;
+        Class<?> clazz;
+        block2: {
+            clazz = null;
+            int n = 9Q.a(l, l2);
+            object = a[n];
+            try {
+                if (!(object instanceof String)) break block2;
+                9Q.a[n] = clazz = Class.forName(b[n]);
+            }
+            catch (Exception exception) {
+                throw new RuntimeException(exception.toString());
+            }
+        }
+        clazz = (Class<?>)object;
+        return clazz;
+    }
+
+    private static Field a(Class clazz, String string, Class clazz2) {
+        for (Field field : clazz.getDeclaredFields()) {
+            if (!field.getName().equals(string) || field.getType() != clazz2) continue;
+            return field;
+        }
+        return null;
+    }
+
+    private static Field b(Class clazz, String string, Class clazz2) {
+        Field field = 9Q.a(clazz, string, clazz2);
+        if (field != null) {
+            return field;
+        }
+        Class<?>[] classArray = clazz.getInterfaces();
+        if (classArray != null) {
+            for (int i = 0; i < classArray.length; ++i) {
+                field = 9Q.b(classArray[i], string, clazz2);
+                if (field == null) continue;
+                return field;
+            }
+        }
+        return null;
+    }
+
+    private static Field c(long l, long l2) {
+        int n = 9Q.a(l, l2);
+        Object object = a[n];
+        if (object instanceof String) {
+            String string = b[n];
+            int n2 = string.indexOf(8);
+            Class clazz = 9Q.b(Long.parseLong(string.substring(0, n2), 36), 0L);
+            int n3 = string.indexOf(8, ++n2);
+            String string2 = string.substring(n2, n3);
+            Class clazz2 = 9Q.b(Long.parseLong(string.substring(++n3), 36), 0L);
+            Class clazz3 = clazz;
+            while (true) {
+                Field field;
+                if ((field = 9Q.a(clazz3, string2, clazz2)) != null) {
+                    9Q.a[n] = field;
+                    return field;
+                }
+                Class<?>[] classArray = clazz3.getInterfaces();
+                if (classArray != null) {
+                    for (int i = 0; i < classArray.length; ++i) {
+                        field = 9Q.b(classArray[i], string2, clazz2);
+                        if (field == null) continue;
+                        9Q.a[n] = field;
+                        return field;
+                    }
+                }
+                if (clazz3.getName().equals( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29323))) break;
+                if ((clazz3 = clazz3.getSuperclass()) != null) continue;
+                clazz3 = 9Q.b( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47527), 0L);
+            }
+            StringBuffer stringBuffer = new StringBuffer();
+            stringBuffer.append( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29324)).append(clazz.getName()).append(' ').append(clazz2.getName()).append(' ').append(string2);
+            throw new RuntimeException(stringBuffer.toString());
+        }
+        return (Field)object;
+    }
+
+    private static Method a(Class clazz, String string, Class clazz2, int n, Class[] classArray) {
+        block0: for (Method method : clazz.getDeclaredMethods()) {
+            Class<?>[] classArray2;
+            if (!method.getName().equals(string) || method.getReturnType() != clazz2 || (classArray2 = method.getParameterTypes()).length != n) continue;
+            for (int i = 0; i < n; ++i) {
+                if (classArray2[i] != classArray[i]) continue block0;
+            }
+            return method;
+        }
+        return null;
+    }
+
+    private static Method b(Class clazz, String string, Class clazz2, int n, Class[] classArray) {
+        Method method = 9Q.a(clazz, string, clazz2, n, classArray);
+        if (method != null) {
+            return method;
+        }
+        Class<?>[] classArray2 = clazz.getInterfaces();
+        if (classArray2 != null) {
+            for (int i = 0; i < classArray2.length; ++i) {
+                method = 9Q.b(classArray2[i], string, clazz2, n, classArray);
+                if (method == null) continue;
+                return method;
+            }
+        }
+        return null;
+    }
+
+    private static Method d(long l, long l2) {
+        int n = 9Q.a(l, l2);
+        Object object = a[n];
+        if (object instanceof String) {
+            Class<?>[] classArray;
+            Class clazz;
+            Class clazz2;
+            Class[] classArray2;
+            int n2;
+            String string;
+            Class clazz3;
+            block10: {
+                String string2 = b[n];
+                int n3 = string2.indexOf(8);
+                clazz3 = 9Q.b(Long.parseLong(string2.substring(0, n3), 36), 0L);
+                int n4 = string2.indexOf(8, ++n3);
+                string = string2.substring(n3, n4);
+                int n5 = -1;
+                int n6 = n4;
+                do {
+                    ++n5;
+                    ++n6;
+                } while ((n6 = string2.indexOf(8, n6)) > -1);
+                n2 = n5 - 1;
+                classArray2 = new Class[n2];
+                clazz2 = null;
+                n6 = n4 + 1;
+                for (int i = 0; i < n5; ++i) {
+                    int n7 = string2.indexOf(8, n6);
+                    clazz2 = 9Q.b(Long.parseLong(string2.substring(n6, n7), 36), 0L);
+                    if (i < n2) {
+                        classArray2[i] = clazz2;
+                    }
+                    n6 = n7 + 1;
+                }
+                clazz = clazz3;
+                do {
+                    if ((classArray = 9Q.a(clazz, string, clazz2, n2, classArray2)) != null) {
+                        9Q.a[n] = classArray;
+                        return classArray;
+                    }
+                    if (clazz.getName().equals( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29325))) break block10;
+                } while ((clazz = clazz.getSuperclass()) != null);
+                clazz = 9Q.b( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47528), 0L);
+            }
+            clazz = clazz3;
+            while (true) {
+                if ((classArray = clazz.getInterfaces()) != null) {
+                    for (int i = 0; i < classArray.length; ++i) {
+                        Method method = 9Q.b(classArray[i], string, clazz2, n2, classArray2);
+                        if (method == null) continue;
+                        9Q.a[n] = method;
+                        return method;
+                    }
+                }
+                if (clazz.getName().equals( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29326))) break;
+                if ((clazz = clazz.getSuperclass()) != null) continue;
+                clazz = 9Q.b( /* dynamic constant */ (long)Constants.cl("c", MethodHandles.lookup(), "cl", 9Q.class, 47529), 0L);
+            }
+            StringBuffer stringBuffer = new StringBuffer();
+            stringBuffer.append( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29327)).append(clazz3.getName()).append(' ').append(clazz2.getName()).append(' ').append(string).append('(');
+            int n8 = 0;
+            while (n8 < n2) {
+                stringBuffer.append(classArray2[n8].getName());
+                if (++n8 >= n2) continue;
+                stringBuffer.append( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29328));
+            }
+            stringBuffer.append(')');
+            throw new RuntimeException(stringBuffer.toString());
+        }
+        return (Method)object;
+    }
+
+    private static MethodHandle a(MethodHandles.Lookup lookup, MutableCallSite mutableCallSite, String string, MethodType methodType, long l, long l2) {
+        char c = string.charAt(0);
+        MethodHandle methodHandle = null;
+        Field field = null;
+        Method method = null;
+        try {
+            if (c == '\u00a2' || c == 'c' || c == 'q' || c == 'F') {
+                field = 9Q.c(l, l2);
+                Class<?> clazz = field.getDeclaringClass();
+                String string2 = field.getName();
+                Class<?> clazz2 = field.getType();
+                methodHandle = c == '\u00a2' ? lookup.findGetter(clazz, string2, clazz2) : (c == 'c' ? lookup.findSetter(clazz, string2, clazz2) : (c == 'q' ? lookup.findStaticGetter(clazz, string2, clazz2) : lookup.findStaticSetter(clazz, string2, clazz2)));
+            } else {
+                method = 9Q.d(l, l2);
+                Class<?> clazz = method.getDeclaringClass();
+                String string3 = method.getName();
+                MethodType methodType2 = MethodType.methodType(method.getReturnType(), method.getParameterTypes());
+                methodHandle = c == '\u00e4' ? lookup.findVirtual(clazz, string3, methodType2) : (c == '\u00f4' ? lookup.findStatic(clazz, string3, methodType2) : lookup.findSpecial(clazz, string3, methodType2, clazz));
+            }
+            return MethodHandles.dropArguments(methodHandle, methodType.parameterCount() - 2, new Class[]{Long.TYPE, Long.TYPE});
+        }
+        catch (Exception exception) {
+            StringBuilder stringBuilder = new StringBuilder();
+            stringBuilder.append(exception.getClass().getName()).append( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29329)).append(field != null ? field.toString() : (method != null ? method.toString() : ( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29330)))).append( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29331)).append(exception.toString());
+            throw new RuntimeException(stringBuilder.toString());
+        }
+    }
+
+    private static Object a(MethodHandles.Lookup lookup, MutableCallSite mutableCallSite, String string, MethodType methodType, Object[] objectArray) {
+        int n = objectArray.length - 2;
+        long l = (Long)objectArray[n];
+        long l2 = (Long)objectArray[++n];
+        MethodHandle methodHandle = 9Q.a(lookup, mutableCallSite, string, methodType, l, l2);
+        mutableCallSite.setTarget(MethodHandles.explicitCastArguments(methodHandle, methodType));
+        return methodHandle.asSpreader(Object[].class, objectArray.length).invoke(objectArray);
+    }
+
+    private static CallSite a(MethodHandles.Lookup lookup, String string, MethodType methodType) {
+        MutableCallSite mutableCallSite = new MutableCallSite(methodType);
+        try {
+            mutableCallSite.setTarget(MethodHandles.explicitCastArguments(MethodHandles.insertArguments(cfr_ldc_0().asCollector(Object[].class, methodType.parameterCount()), 0, lookup, mutableCallSite, string, methodType), methodType));
+        }
+        catch (Exception exception) {
+            throw new RuntimeException(( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29332)) + ( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29333)) + string + ( /* dynamic constant */ (String)Constants.cs("c", MethodHandles.lookup(), "cs", 9Q.class, 29334)) + methodType.toString(), exception);
+        }
+        return mutableCallSite;
+    }
+
+    /*
+     * Works around MethodHandle LDC.
+     */
+    static MethodHandle cfr_ldc_0() {
+        try {
+            return MethodHandles.lookup().findStatic(9Q.class, "a", MethodType.fromMethodDescriptorString("(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/invoke/MutableCallSite;Ljava/lang/String;Ljava/lang/invoke/MethodType;[Ljava/lang/Object;)Ljava/lang/Object;", null));
+        }
+        catch (NoSuchMethodException | IllegalAccessException except) {
+            throw new IllegalArgumentException(except);
+        }
+    }
+}
+
